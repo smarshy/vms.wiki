@@ -8,12 +8,17 @@ add profile/blog and code repository links
 
 ## Completed tasks:
 
-| Tasks                                          | Related Issue/PR | Status|
-|----------------------------------------------------------|:--------:|:-------: |
+| Tasks                                          | Related Issue/PR in VMS| Status|
+|----------------------------------------------------------|:-------------:|:-------: |
 | Added automated tests to vms and synced them as per latest code |  [PR-315](https://github.com/systers/vms/pull/315)| Merged| 
-| Integrated VMS with Travis | [Issue-140](https://github.com/systers/vms/issues/140), [PR-332](https://github.com/systers/vms/pull/332), [PR-334](https://github.com/systers/vms/pull/334)| Merged|
+| Integrated VMS with Travis | [Issue-140](https://github.com/systers/vms/issues/140), [PR-332](https://github.com/systers/vms/pull/332), [PR-334](https://github.com/systers/vms/pull/334), [343](https://github.com/systers/vms/pull/343)| Merged|
 | Increased test coverage via functional tests | [Issue-346](https://github.com/systers/vms/issues/346), [PR-347](https://github.com/systers/vms/pull/347), [PR-335](https://github.com/systers/vms/pull/335), [PR-357](https://github.com/systers/vms/pull/357)| Merged|
-  
+| Minor changes to configure coverage for vms | [PR-348](https://github.com/systers/vms/pull/348), [PR-353](https://github.com/systers/vms/pull/353)| Merged|
+| Reduced time, duplication for unit tests | [Issue-344](https://github.com/systers/vms/issues/344), [Issue-369](https://github.com/systers/vms/issues/369), [PR-356](https://github.com/systers/vms/pull/356), [PR-339](https://github.com/systers/vms/pull/339)| Merged|
+| Increased test coverage via unit tests | [Issue-346](https://github.com/systers/vms/issues/346), [PR-358](https://github.com/systers/vms/pull/358), [PR-360](https://github.com/systers/vms/pull/360)| Merged|
+| Reduced time, duplication for selenium tests | [Issue-369](https://github.com/systers/vms/issues/369), [PR-370](https://github.com/systers/vms/pull/370) | Merged|
+| Migrated entire test architecture to POM | [Issue-369](https://github.com/systers/vms/issues/369), [Issue-376](https://github.com/systers/vms/issues/376)[PR-375](https://github.com/systers/vms/pull/375) | Open|
+| Documentation | | |
 
 ## Results/ Summary
 
