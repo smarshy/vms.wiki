@@ -22,12 +22,19 @@ For submission purpose, systers automated testing repository has been used while
 | Increased test coverage via unit tests | [Issue-346](https://github.com/systers/vms/issues/346), [PR-358](https://github.com/systers/vms/pull/358), [PR-360](https://github.com/systers/vms/pull/360)| Merged|
 | Reduced time, duplication for selenium tests | [Issue-369](https://github.com/systers/vms/issues/369), [PR-370](https://github.com/systers/vms/pull/370) | Merged|
 | Migrated entire test architecture to POM | [Issue-369](https://github.com/systers/vms/issues/369), [Issue-376](https://github.com/systers/vms/issues/376), [PR-375](https://github.com/systers/vms/pull/375) | Open|
+| Added DataBase checks | | |
+| Setup local integration with browserstack | | |
 | Documentation | | |
 
 ## Results/ Summary
+* Migrated entire selenium test architecture of around 115 tests to follow page object model design, thus increasing scalibility and ease of maintenance for the system
+* Refactored existing 167 tests to enhance re usability and got : 
+ 41% reduction in timings and 30% reduction in duplication for automated selenium tests |
+ 74% reduction in database objects, 50% reduction in timings and 50% reduction in duplication for unit tests
+* Setup Travis as well as local browserstack integration for vms
+* Increased coverage to 83% by fixing errors in initial 76 tests, adding x new selenium tests and extending y unit tests
 
-Add links to documents for timing, duplication, migration, 
+Documents recording reductions - [unit](https://docs.google.com/spreadsheets/d/1UZgyiU292uWTiriv9kMA2B8uFwF0hu5gX7EF_xV5jDk/edit?usp=sharing) and [selenium](https://docs.google.com/spreadsheets/d/1srHVtKDA8x74uqoL6tNMvN5apaZjuvAflMg84oPgHzA/edit?usp=sharing)
 
 ## Future work
-
-notes about extending browserstack testing, coverage  
+* Browserstack testing has been setup for my fork of VMS using username and local access key for my account. For the main project, these need to be updated to use the Systers account. Also, the desired capabilities need to be updated as per requirements and the results of the tests need to be recorded.
