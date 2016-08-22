@@ -32,7 +32,7 @@ For submission purpose, systers automated testing repository has been used while
  41% reduction in timings and 30% reduction in duplication for automated selenium tests |
  74% reduction in database objects, 50% reduction in timings and 50% reduction in duplication for unit tests
 * Setup Travis as well as local browserstack integration for vms
-* Increased coverage to 83% by fixing errors in initial 76 tests, adding x new selenium tests and extending y unit tests
+* Increased coverage to 83% by fixing errors in initial 76 tests, adding 45 new selenium tests and extending 22 unit tests
 
 Documents recording reductions - [unit](https://docs.google.com/spreadsheets/d/1UZgyiU292uWTiriv9kMA2B8uFwF0hu5gX7EF_xV5jDk/edit?usp=sharing) and [selenium](https://docs.google.com/spreadsheets/d/1srHVtKDA8x74uqoL6tNMvN5apaZjuvAflMg84oPgHzA/edit?usp=sharing)
 
