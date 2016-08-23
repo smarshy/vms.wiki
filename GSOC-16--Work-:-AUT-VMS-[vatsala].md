@@ -34,7 +34,7 @@ For submission purpose, systers automated testing repository has been used while
 
 | Test Type | Time| Duplication| Database objects|
 |---------------|:-------:|:-------: |:-------: |
-|Selenium|41%|30%|-|
+|Selenium|41%|30%|N/A|
 |Unit|50%|50%|74%|
 
 * Increased test coverage to 83% by fixing errors in initial 76 tests, adding 45 new selenium tests, extending 22 unit tests and adding database checks to 64 tests
